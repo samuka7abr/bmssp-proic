@@ -34,9 +34,12 @@ make clean
 | 2032 | Jogo dos Oito | BFS em estados (8-puzzle) | B, C | https://judge.beecrowd.com/pt/problems/view/2032 |
 | 2246 | Ladrilhos | Flood fill (DFS com pilha) | DFS | https://judge.beecrowd.com/pt/problems/view/2246 |
 | 2357 | Violência em Sildávia | Ciclo em não dirigido | DFS | https://judge.beecrowd.com/pt/problems/view/2357 |
+| 2403 | Escalonamento Ótimo | Topológica lexicográfica (Kahn + min-heap) | DFS | https://judge.beecrowd.com/pt/problems/view/2403 |
 | 3061 | Manchas de Pele | Flood fill | C | https://judge.beecrowd.com/pt/problems/view/3061 |
 
-Extra (LeetCode, em `../leetcode/2290`): Minimum Obstacle Removal to Reach Corner, BFS 0-1.
+Extras:
+- LeetCode, em `../leetcode/`: 2290 Minimum Obstacle Removal to Reach Corner (BFS 0-1), 210 Course Schedule II (topológica por DFS), 329 Longest Increasing Path in a Matrix (DFS com memo em DAG).
+- CSES, em `../cses/`: 1681 Game Routes (contagem de caminhos em DAG).
 
 **Listas:**
 - **A:** Questões de menor caminho Beecrowd (20/09)
